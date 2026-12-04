@@ -1,0 +1,8 @@
+# label:color_rgb:parts:actions
+background:0,0,0::
+target_close_center:128,0,0::
+target_close_left:0,128,0::
+target_close_right:128,128,0::
+target_left:0,0,128::
+target_center:128,0,128::
+target_right:0,128,128::
